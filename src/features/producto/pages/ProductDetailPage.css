@@ -1,0 +1,48 @@
+.detail-container {
+  display: flex;
+  gap: 40px;
+}
+
+.gallery-section {
+  display: flex;
+  gap: 20px;
+}
+
+.thumbnails-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.thumbnails-panel img {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  cursor: pointer;
+}
+
+.main-image-panel img {
+  width: 500px;
+  height: 500px;
+  object-fit: cover;
+}
+
+.info-section {
+  width: 200px;
+}
+
+.detail-title {
+  font-size: 35px;
+}
+
+.detail-price {
+  font-size: 45px;
+  margin: 20px 0;
+}
+
+.btn-buy,
+.btn-cart {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+}

@@ -1,0 +1,54 @@
+
+
+.layout-container {
+  min-height: 100vh;
+}
+
+.top-navbar {
+  height: 60px;
+  background: #d26c19;
+  color: white;
+  display: flex;
+  align-items: center;
+  padding: 0 20px;
+}
+
+.brand-title {
+  margin-left: 15px;
+  font-size: 18px;
+}
+
+.layout-body {
+  display: flex;
+}
+
+.sidebar-drawer {
+  width: 220px;
+  min-height: calc(100vh - 60px); 
+  border-right: 1px solid #ddd;
+  background: white;
+}
+
+.drawer-nav {
+  display: flex;
+  flex-direction: column;
+}
+
+.nav-item {
+  padding: 20px;
+  text-decoration: none;
+  color: black;
+}
+
+.nav-item:hover {
+  background: #f5f5f5;
+}
+
+.active {
+  background: #e3f2fd;
+}
+
+.main-content {
+  flex: 1;
+  padding: 25px;
+}
